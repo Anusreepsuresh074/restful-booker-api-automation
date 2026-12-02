@@ -1,0 +1,10 @@
+2026-12-02 23:31:14,594 | INFO | src.core.api_base | POST https://restful-booker.herokuapp.com/auth | params=None | json={'username': 'admin', 'password': '***'}
+2026-12-02 23:31:14,632 | INFO | src.core.api_base | -> 200 {"token": "***"}
+2026-12-02 23:31:14,637 | INFO | src.core.api_base | POST https://restful-booker.herokuapp.com/booking | params=None | json={'firstname': 'Fn7d01f287bb', 'lastname': 'Ln37dd9369f7', 'totalprice': 111, 'depositpaid': True, 'bookingdates': {'checkin': '2026-01-01', 'checkout': '2026-01-05'}, 'additionalneeds': 'Breakfast'}
+2026-12-02 23:31:14,705 | INFO | src.core.api_base | -> 200 {"bookingid": 63, "booking": {"firstname": "Fn7d01f287bb", "lastname": "Ln37dd9369f7", "totalprice": 111, "depositpaid": true, "bookingdates": {"checkin": "2026-01-01", "checkout": "2026-01-05"}, "additionalneeds": "Breakfast"}}
+2026-12-02 23:31:14,714 | INFO | src.core.api_base | PUT https://restful-booker.herokuapp.com/booking/63 | params=None | json={'firstname': 'Fn9fcf4ffc9d', 'lastname': 'Ln993ddb9486', 'totalprice': 111, 'depositpaid': True, 'bookingdates': {'checkin': '2026-01-01', 'checkout': '2026-01-05'}, 'additionalneeds': 'Breakfast'}
+2026-12-02 23:31:14,738 | INFO | src.core.api_base | -> 200 {"firstname": "Fn9fcf4ffc9d", "lastname": "Ln993ddb9486", "totalprice": 111, "depositpaid": true, "bookingdates": {"checkin": "2026-01-01", "checkout": "2026-01-05"}, "additionalneeds": "Breakfast"}
+2026-12-02 23:31:14,746 | INFO | src.core.api_base | GET https://restful-booker.herokuapp.com/booking/63 | params=None | json=None
+2026-12-02 23:31:14,778 | INFO | src.core.api_base | -> 200 {"firstname": "Fn9fcf4ffc9d", "lastname": "Ln993ddb9486", "totalprice": 111, "depositpaid": true, "bookingdates": {"checkin": "2026-01-01", "checkout": "2026-01-05"}, "additionalneeds": "Breakfast"}
+2026-12-02 23:31:14,788 | INFO | src.core.api_base | DELETE https://restful-booker.herokuapp.com/booking/63 | params=None | json=None
+2026-12-02 23:31:14,816 | INFO | src.core.api_base | -> 201 Created

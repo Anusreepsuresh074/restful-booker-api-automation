@@ -1,3 +1,0 @@
-DELETE https://restful-booker.herokuapp.com/booking/62
-params=None
-json=None

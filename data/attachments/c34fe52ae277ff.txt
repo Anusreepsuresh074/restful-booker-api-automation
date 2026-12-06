@@ -1,0 +1,2 @@
+2026-12-06 09:37:47,840 | INFO | src.core.api_base | POST https://restful-booker.herokuapp.com/auth | params=None | json={'username': 'admin', 'password': '***'}
+2026-12-06 09:37:47,887 | INFO | src.core.api_base | -> 200 {"token": "***"}

@@ -1,3 +1,0 @@
-GET https://restful-booker.herokuapp.com/booking
-params={'firstname': 'NoMatchb0f9670daf304c3fb841914fc214c78f'}
-json=None

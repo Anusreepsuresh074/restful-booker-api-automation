@@ -1,2 +1,0 @@
-2026-12-09 13:53:40,913 | INFO | src.core.api_base | POST https://restful-booker.herokuapp.com/auth | params=None | json={'username': 'admin'}
-2026-12-09 13:53:40,963 | INFO | src.core.api_base | -> 200 {"reason": "Bad credentials"}

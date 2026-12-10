@@ -1,0 +1,10 @@
+2026-12-10 16:06:49,054 | INFO | src.core.api_base | POST https://restful-booker.herokuapp.com/auth | params=None | json={'username': 'admin', 'password': '***'}
+2026-12-10 16:06:49,247 | INFO | src.core.api_base | -> 200 {"token": "***"}
+2026-12-10 16:06:49,250 | INFO | src.core.api_base | POST https://restful-booker.herokuapp.com/booking | params=None | json={'firstname': 'Fna9cd992000', 'lastname': 'Lnf2d6dae7bc', 'totalprice': 111, 'depositpaid': True, 'bookingdates': {'checkin': '2026-01-01', 'checkout': '2026-01-05'}, 'additionalneeds': 'Breakfast'}
+2026-12-10 16:06:49,374 | INFO | src.core.api_base | -> 200 {"bookingid": 2796, "booking": {"firstname": "Fna9cd992000", "lastname": "Lnf2d6dae7bc", "totalprice": 111, "depositpaid": true, "bookingdates": {"checkin": "2026-01-01", "checkout": "2026-01-05"}, "additionalneeds": "Breakfast"}}
+2026-12-10 16:06:49,380 | INFO | src.core.api_base | PUT https://restful-booker.herokuapp.com/booking/2796 | params=None | json={'firstname': 'Fn3975e0bfa5', 'lastname': 'Ln955e3ed370', 'totalprice': 111, 'depositpaid': True, 'bookingdates': {'checkin': '2026-01-01', 'checkout': '2026-01-05'}, 'additionalneeds': 'Breakfast'}
+2026-12-10 16:06:49,506 | INFO | src.core.api_base | -> 200 {"firstname": "Fn3975e0bfa5", "lastname": "Ln955e3ed370", "totalprice": 111, "depositpaid": true, "bookingdates": {"checkin": "2026-01-01", "checkout": "2026-01-05"}, "additionalneeds": "Breakfast"}
+2026-12-10 16:06:49,509 | INFO | src.core.api_base | GET https://restful-booker.herokuapp.com/booking/2796 | params=None | json=None
+2026-12-10 16:06:49,627 | INFO | src.core.api_base | -> 200 {"firstname": "Fn3975e0bfa5", "lastname": "Ln955e3ed370", "totalprice": 111, "depositpaid": true, "bookingdates": {"checkin": "2026-01-01", "checkout": "2026-01-05"}, "additionalneeds": "Breakfast"}
+2026-12-10 16:06:49,634 | INFO | src.core.api_base | DELETE https://restful-booker.herokuapp.com/booking/2796 | params=None | json=None
+2026-12-10 16:06:49,766 | INFO | src.core.api_base | -> 201 Created

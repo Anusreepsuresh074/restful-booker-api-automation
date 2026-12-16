@@ -1,3 +1,0 @@
-PATCH https://restful-booker.herokuapp.com/booking/3534
-params=None
-json={'firstname': 'Updated61c8814293'}

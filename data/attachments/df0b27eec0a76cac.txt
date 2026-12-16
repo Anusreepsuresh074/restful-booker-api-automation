@@ -1,0 +1,3 @@
+GET https://restful-booker.herokuapp.com/booking/3549
+params=None
+json=None

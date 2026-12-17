@@ -1,0 +1,8 @@
+2026-12-17 07:53:51,027 | INFO | src.core.api_base | POST https://restful-booker.herokuapp.com/auth | params=None | json={'username': 'admin', 'password': '***'}
+2026-12-17 07:53:51,145 | INFO | src.core.api_base | -> 200 {"token": "***"}
+2026-12-17 07:53:51,149 | INFO | src.core.api_base | POST https://restful-booker.herokuapp.com/booking | params=None | json={'firstname': 'Fnd9c46e7e7a', 'lastname': 'Lne1aa204f0b', 'totalprice': 111, 'depositpaid': True, 'bookingdates': {'checkin': '2026-01-01', 'checkout': '2026-01-05'}, 'additionalneeds': 'Breakfast'}
+2026-12-17 07:53:51,252 | INFO | src.core.api_base | -> 200 {"bookingid": 1531, "booking": {"firstname": "Fnd9c46e7e7a", "lastname": "Lne1aa204f0b", "totalprice": 111, "depositpaid": true, "bookingdates": {"checkin": "2026-01-01", "checkout": "2026-01-05"}, "additionalneeds": "Breakfast"}}
+2026-12-17 07:53:51,258 | INFO | src.core.api_base | GET https://restful-booker.herokuapp.com/booking | params={'firstname': 'Fnd9c46e7e7a', 'lastname': 'Lne1aa204f0b'} | json=None
+2026-12-17 07:53:51,389 | INFO | src.core.api_base | -> 200 [{"bookingid": 1531}]
+2026-12-17 07:53:51,394 | INFO | src.core.api_base | DELETE https://restful-booker.herokuapp.com/booking/1531 | params=None | json=None
+2026-12-17 07:53:51,508 | INFO | src.core.api_base | -> 201 Created

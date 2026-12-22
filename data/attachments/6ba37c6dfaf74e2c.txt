@@ -1,0 +1,2 @@
+status_code=200
+{"bookingid": 4190, "booking": {"firstname": "Fnd35cff93aa", "lastname": "Ln89b28e5c91", "totalprice": 111, "depositpaid": true, "bookingdates": {"checkin": "2026-01-01", "checkout": "2026-01-05"}, "additionalneeds": "Breakfast"}}

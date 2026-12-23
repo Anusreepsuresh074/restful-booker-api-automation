@@ -1,0 +1,3 @@
+PUT https://restful-booker.herokuapp.com/booking/4820
+params=None
+json={'firstname': 'Fnf2f20136c8', 'lastname': 'Lnbc698c665f', 'totalprice': 111, 'depositpaid': True, 'bookingdates': {'checkin': '2026-01-01', 'checkout': '2026-01-05'}, 'additionalneeds': 'Breakfast'}

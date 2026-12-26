@@ -1,0 +1,2 @@
+2026-12-26 07:56:31,086 | INFO | src.core.api_base | GET https://restful-booker.herokuapp.com/ping | params=None | json=None
+2026-12-26 07:56:31,113 | INFO | src.core.api_base | -> 201 Created

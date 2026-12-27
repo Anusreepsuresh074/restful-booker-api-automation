@@ -1,0 +1,2 @@
+2026-12-27 07:56:40,660 | INFO | src.core.api_base | GET https://restful-booker.herokuapp.com/booking | params={'firstname': 'NoMatch5f36bec02da0466d84d411604dc8faa1'} | json=None
+2026-12-27 07:56:40,796 | INFO | src.core.api_base | -> 200 []

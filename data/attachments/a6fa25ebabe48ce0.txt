@@ -1,0 +1,3 @@
+PUT https://restful-booker.herokuapp.com/booking/2389
+params=None
+json={'firstname': 'PartialOnly'}

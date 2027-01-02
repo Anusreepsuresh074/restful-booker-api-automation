@@ -1,2 +1,0 @@
-status_code=200
-{"firstname": "Fn127d3279ce", "lastname": "Ln89722ff230", "totalprice": 111, "depositpaid": true, "bookingdates": {"checkin": "2026-01-01", "checkout": "2026-01-05"}, "additionalneeds": "Breakfast"}
